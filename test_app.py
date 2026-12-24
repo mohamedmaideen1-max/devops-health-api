@@ -18,6 +18,7 @@ class ApiTests(unittest.TestCase):
         response = self.client.get("/info")
         self.assertEqual(response.status_code, 200)
         self.assertIn("hostname", response.json)
+        print("hello world init test")
 
 if __name__ == "__main__":
     unittest.main()
