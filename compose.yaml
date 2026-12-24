@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    image: devops-health-api2:latest
+    ports:
+      - "127.0.0.1:8082:8082"
+    environment:
+      APP_MESSAGE: "Hello from Docker Compose"
+      APP_VERSION: "1.0"
+    restart: unless-stopped
